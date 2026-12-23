@@ -336,7 +336,7 @@ footer a{color:var(--yel)}
 
 <footer class="band">
   <div class="wrap">
-    البيانات محدّثة حتى 20 ديسمبر 2026، ومصدرها <a href="https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D9%82/%D8%A7%D9%84%D9%86%D8%B5%D8%B1/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC/57jcqe38hakh2hfit2zsogsb">Goal</a> و<a href="https://www.kooora.com/">كووورة</a> و<a href="https://www.sportsmole.co.uk/football/al-nassr/fixtures-and-results.html">Sports Mole</a>. المواعيد البعيدة قد تتغير، وما لم يُعلن وقته يظهر «يُحدد لاحقاً». شارات الأندية المنافسة تصميم مبسط وليست شعاراتها الرسمية. الشريط الإخباري عناوين مختصرة من أخبار <a href="https://www.kooora.com/">كووورة</a>. صفحة جماهيرية غير رسمية.
+    البيانات محدّثة حتى 23 ديسمبر 2026، ومصدرها <a href="https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D9%82/%D8%A7%D9%84%D9%86%D8%B5%D8%B1/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC/57jcqe38hakh2hfit2zsogsb">Goal</a> و<a href="https://www.kooora.com/">كووورة</a> و<a href="https://www.sportsmole.co.uk/football/al-nassr/fixtures-and-results.html">Sports Mole</a>. المواعيد البعيدة قد تتغير، وما لم يُعلن وقته يظهر «يُحدد لاحقاً». شارات الأندية المنافسة تصميم مبسط وليست شعاراتها الرسمية. الشريط الإخباري عناوين مختصرة من أخبار <a href="https://www.kooora.com/">كووورة</a>. صفحة جماهيرية غير رسمية.
   </div>
 </footer>
 
@@ -369,7 +369,7 @@ const M=[
 ["2026-12-12","19:00","spl","الجولة 15","الشباب",1,HOME,2,1],
 ["2026-12-16","19:00","spl","الجولة 16","الفيحاء",0,"ملعب المجمعة",4,2],
 ["2026-12-20","19:00","sc","نصف النهائي","الخلود",null,"ملعب جابر الأحمد، الكويت",2,0,0],
-["2026-12-23","19:00","sc","النهائي","الأهلي",null,"ملعب جابر الأحمد، الكويت",null,null,0],
+["2026-12-23","19:00","sc","النهائي","الأهلي",null,"ملعب جابر الأحمد، الكويت",3,1,0],
 ["2026-12-27","19:00","acl","الجولة 6","الوصل",1,HOME],
 ["2027-01-01","20:30","spl","الجولة 17","الهلال",1,HOME],
 ["2027-01-07","20:30","spl","الجولة 18","الفتح",0,"ملعب نادي الفتح، الأحساء"],
@@ -420,7 +420,7 @@ const EMB='<img src="logo.png" alt="النصر">';
 // LINEUPS: Al-Nassr starting XI per match date, filled only once a reliable source publishes it (about 1 hour before kickoff).
 // LU["YYYY-MM-DD"]={f:"4-2-3-1",lines:[[GK],[defenders right->left],[...],[forwards]] each player [name,number], bench:[...], src:"...", t:"18:02"}
 // LIVE: in-match score for the next match, updated during the match by scheduled checks. st: "live" | "ht" | "ft"; gf/ga = Al-Nassr / opponent; ev = [[minute, text]].
-const LIVE={d:"2026-12-20",st:"ft",gf:2,ga:0,min:"",ev:[["35","جواو فيليكس"],["","ساديو ماني"]],upd:"9:00 م"};
+const LIVE={d:"2026-12-23",st:"ft",gf:3,ga:1,min:"",ev:[["9","راكان الغامدي"],["","كريستيانو رونالدو (ركلة جزاء)"],["88","ساديو ماني"]],upd:"9:00 م"};
 // TV: broadcasters per match date {ch, com (commentator), note}; src cited in the popup.
 const TV={"2026-12-23":{list:[{ch:"ثمانية 3",note:"وعبر تطبيق ثمانية"},{ch:"الكويت الرياضية",com:"خليل البلوشي"}],src:"كووورة، 21 ديسمبر 2026"}};
 const LU={"2026-12-23":{f:"4-3-3",lines:[[["بينتو",null,"bento"]],[["أيمن يحيى",null,"yahya"],["عواد أمان",null,null],["محمد سيماكان",null,"simakan"],["سالم النجدي",null,"najdi"]],[["سامو كوستا",null,"costa"],["أنجيلو غابرييل",null,null],["راكان الغامدي",null,null]],[["جواو فيليكس",null,"felix"],["كريستيانو رونالدو",null,"ronaldo"],["ساديو ماني",null,"mane"]]],bench:[],src:"كورة بلس وسعودي (23 ديسمبر 2026)",t:"18:15"}};
@@ -456,8 +456,8 @@ document.getElementById("ttrack").innerHTML=one+one.replace(/<a /g,'<a tabindex=
 
 /* goals */
 {
-const CR=991,GOAL=1000,clubG=M.filter(m=>m.played).reduce((a,m)=>a+m.gf,0),np=M.filter(m=>m.played).length;
-document.getElementById("goals").innerHTML=`<div class="gtop"><div class="gtxt"><h3>رونالدو نحو الهدف 1000</h3><div class="gnum"><b>${CR}</b><span>متبقي ${GOAL-CR} هدفاً</span></div><div class="gbar" role="img" aria-label="${CR} من ${GOAL}"><i style="width:${CR/GOAL*100}%"></i></div><small>أهداف رسمية حتى 16 ديسمبر 2026 · المصدر سعودي سبورت وصحيفة سلاطين (ثنائية الفيحاء)</small></div><img class="gsil" src="cr7sil.png" alt="" width="277" height="360"></div><div class="club"><span>أهداف النصر هذا الموسم</span><span><b>${clubG}</b> في ${np} مباراة</span></div>`;
+const CR=992,GOAL=1000,clubG=M.filter(m=>m.played).reduce((a,m)=>a+m.gf,0),np=M.filter(m=>m.played).length;
+document.getElementById("goals").innerHTML=`<div class="gtop"><div class="gtxt"><h3>رونالدو نحو الهدف 1000</h3><div class="gnum"><b>${CR}</b><span>متبقي ${GOAL-CR} هدفاً</span></div><div class="gbar" role="img" aria-label="${CR} من ${GOAL}"><i style="width:${CR/GOAL*100}%"></i></div><small>أهداف رسمية حتى 23 ديسمبر 2026 · المصدر القاهرة 24 وهاي كورة (هدفه في نهائي السوبر)</small></div><img class="gsil" src="cr7sil.png" alt="" width="277" height="360"></div><div class="club"><span>أهداف النصر هذا الموسم</span><span><b>${clubG}</b> في ${np} مباراة</span></div>`;
 }
 
 /* standing */
@@ -502,15 +502,15 @@ const CP={
 spl:{tab2:"الترتيب",sum:"المركز 1 · 40 نقطة",body:()=>tblHTML(SPL,0,"الترتيب حتى 12 ديسمبر 2026 (Goal)، مع نتيجة النصر أمام الفيحاء 16 ديسمبر. بعض الفرق لعبت مباريات أقل أو لم تُحدَّث بعد.")},
 acl:{tab2:"الترتيب",sum:"المركز 4 · 12 نقطة",body:()=>tblHTML(ACL,8,"مجموعة الغرب حتى 8 ديسمبر 2026، المصدر ESPN. الخط المتقطع يفصل أول 8 فرق، وهي التي تتأهل إلى دور الـ16. النصر لعب 5 مباريات من 8.")},
 kc:{tab2:"مسار البطولة",sum:"دور الـ16 · 11 يناير",body:()=>`<ol class="path">${step(1,"دور الـ32: ضد الدرعية","18 أغسطس 2026 · خارج أرضه","4 - 1")}${step(0,"دور الـ16: ضد الخلود","11 يناير 2027 · الأول بارك · 20:00","")}${step(0,"ربع النهائي","يُحدد بعد دور الـ16","")}${step(0,"نصف النهائي","",'')}${step(0,"النهائي","","")}</ol><p class="tnote">كأس الملك بنظام خروج المغلوب من مباراة واحدة.</p>`},
-sc:{tab2:"مسار البطولة",sum:"النهائي · 23 ديسمبر",body:()=>`<ol class="path">${step(1,"نصف النهائي: ضد الخلود","20 ديسمبر 2026 · ملعب جابر الأحمد، الكويت","2 - 0")}${step(0,"النهائي: ضد الأهلي","23 ديسمبر 2026 · 19:00 · ملعب جابر الأحمد، الكويت","")}</ol><p class="tnote">كأس السوبر يُلعب بين أربعة فرق بنظام خروج المغلوب في الكويت. الأهلي تأهل بفوزه على القادسية.</p>`}
+sc:{tab2:"مسار البطولة",sum:"🏆 بطل السوبر",body:()=>`<ol class="path">${step(1,"نصف النهائي: ضد الخلود","20 ديسمبر 2026 · ملعب جابر الأحمد، الكويت","2 - 0")}${step(1,"النهائي: ضد الأهلي","23 ديسمبر 2026 · ملعب جابر الأحمد، الكويت","3 - 1")}</ol><p class="tnote">كأس السوبر يُلعب بين أربعة فرق بنظام خروج المغلوب في الكويت. الأهلي تأهل بفوزه على القادسية. النصر توّج باللقب بفوزه 3-1 في النهائي.</p>`}
 };
 const comps=document.getElementById("comps");
 // STATS: Al-Nassr per competition. gf/y/r = team goals, yellow, red (null = not available). sc = [name, goals]. upd = date checked.
-const ST={upd:"20 ديسمبر 2026",
+const ST={upd:"23 ديسمبر 2026",
 spl:{gf:37,y:24,r:1,sc:[["كريستيانو رونالدو",13],["أنجيلو",5],["سامو كوستا",5],["جواو فيليكس",3],["عبدالله الحمدان",3],["ساديو ماني",3],["عبدالإله العمري",2],["كينغسلي كومان",1],["محمد سيماكان",1]],other:1,src:"الأهداف: goal.com (5 ديسمبر) وتقارير مباراتي الشباب (12 ديسمبر) والفيحاء (16 ديسمبر) · البطاقات: ysscores حتى 8 ديسمبر"},
 acl:{gf:14,y:7,r:0,sc:[["جواو فيليكس",4],["أنجيلو",2],["كريستيانو رونالدو",2],["عبدالله الحمدان",1],["عبدالإله العمري",1],["عبدالرحمن غريب",1],["راكان الغامدي",1]],og:2,src:"الأهداف: تقارير المباريات (سبق، عكاظ، الاتحاد الآسيوي) · البطاقات: ysscores"},
 kc:{gf:4,y:null,r:null,sc:[["جواو فيليكس",2],["محمد سيماكان",1],["عبدالله الحمدان",1]],src:"الأهداف: سبق (مباراة الدرعية) · البطاقات غير متوفرة في المصادر"},
-sc:{gf:2,y:null,r:null,sc:[["جواو فيليكس",1],["ساديو ماني",1]],src:"الأهداف: أخبار 24 والشروق (20 ديسمبر) · البطاقات غير متوفرة"},
+sc:{gf:5,y:null,r:null,sc:[["ساديو ماني",2],["جواو فيليكس",1],["راكان الغامدي",1],["كريستيانو رونالدو",1]],src:"الأهداف: أخبار 24 والشروق (20 ديسمبر) والقاهرة 24 وهاي كورة (23 ديسمبر) · البطاقات غير متوفرة لمباراتي البطولة كاملتين"},
 cards:{y:[["جواو فيليكس",7],["سامو كوستا",4],["عبدالإله العمري",2],["نواف بوشل",2],["عبدالله الحمدان",2]],r:[["بنتو",1]],src:"kooora"}};
 const UPN=n=>n===0?"لا مباريات قادمة":n===1?"مباراة قادمة واحدة":n===2?"مباراتان قادمتان":n<=10?n+" مباريات قادمة":n+" مباراة قادمة";
 comps.innerHTML=Object.keys(CP).map(k=>{const n=mOf(k).filter(m=>!m.played).length;return `<div class="ctile"><button class="cbtn" id="cp-${k}" data-k="${k}"><b>${C[k]}</b><span>${CP[k].sum}</span><small>${UPN(n)}</small></button><button class="sbtn" data-st="${k}">📊 إحصائيات النصر</button></div>`}).join("");
